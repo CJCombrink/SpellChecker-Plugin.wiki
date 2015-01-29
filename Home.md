@@ -3,6 +3,7 @@ Welcome to the SpellChecker-Plugin wiki!
 This page will contain useful information about using the SpellChecker Plugin.
 
 ## Images and Screenshots
+Below are a few images that shows the functionality of the SpellChecker Plugin. If an image is too small it can be opened in a new browser or downloaded to get a bigger version of the image. 
 ### QtCreator Example
 ![QtCreator Example](wiki/images/QtCreator.png)
 
