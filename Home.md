@@ -1,6 +1,6 @@
 Welcome to the SpellChecker-Plugin wiki!
 
-This page will contain useful information about using the SpellChecker Plugin.
+This page containa useful information about using the SpellChecker Plugin.
 
 ## Images and Screenshots
 Below are a few images that shows the functionality of the SpellChecker Plugin. If an image is too small it can be opened in a new browser or downloaded to get a bigger version of the image. 
@@ -18,11 +18,16 @@ At the bottom is the "Spelling Mistakes" output pane. This pane lists the spelli
 * The clover button is the 'feeling lucky' option. It will replace the word with the first suggestion in the list of suggestions, if there are suggestions. If there are no suggestions for the word this button will be disabled. 
 A green checkmark in the "Literal" column indicates that the misspelled word is part of a String Literal. <br>
 The table can be sorted according to the "Word", "Literal" and "Line" columns by clicking on the column headings. 
+The output pane creates buttons for each suggestion for a misspelled word, if a misspelled word is selected in the output pane, or the cursor is over a misspelled word in the editor. Pressing one of these buttons will replace the current word with the selected suggestion. 
 
 ### Right Click Context Menu
 ![Right Click Context Menu](wiki/images/RightClickMenu.png)
 
 If the cursor is over a misspelled word and the user right clicks, the "Spell Check" right click menu will become active. From here the same commands can be performed as from the buttons on the output pane as discussed above. The menu will not be active if the cursor in the editor is not over a misspelled word. 
+
+### Quick Fix menu
+
+The Qt Creator quick fix menu will also give the mentioned actions and suggestions when triggered on a misspelled word, either in a comment or part of a string literal. From the menu an action can be selected for the current misspelled word. 
 
 ### Core Settings
 ![Core Plugin Settings](wiki/images/Settings_Core.png)
