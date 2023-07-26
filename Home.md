@@ -1,6 +1,6 @@
 Welcome to the SpellChecker-Plugin wiki!
 
-This page containa useful information about using the SpellChecker Plugin.
+This page contains useful information about using the SpellChecker Plugin.
 
 ## Images and Screenshots
 Below are a few images that shows the functionality of the SpellChecker Plugin. If an image is too small it can be opened in a new browser or downloaded to get a bigger version of the image. 
@@ -27,7 +27,9 @@ If the cursor is over a misspelled word and the user right clicks, the "Spell Ch
 
 ### Quick Fix menu
 
-The Qt Creator quick fix menu will also give the mentioned actions and suggestions when triggered on a misspelled word, either in a comment or part of a string literal. From the menu an action can be selected for the current misspelled word. 
+The Qt Creator quick fix menu (Alt + Return) will also give the mentioned actions and suggestions when triggered on a misspelled word, either in a comment or part of a string literal. From the menu an action can be selected for the current misspelled word.
+
+![QtCreator-QuickFix](https://github.com/CJCombrink/SpellChecker-Plugin/assets/1647870/906ba79a-e33b-4d55-9d14-578ecc25222c)
 
 ### Core Settings
 ![Core Plugin Settings](wiki/images/Settings_Core.png)
