@@ -4,12 +4,14 @@ To build on Windows with MSVC and Ninja the following steps must be followed
 1. Install Qt Creator and plugin 
     - Using Qt Maintenance tool install Qt Creator and the associated "Plugin Development" component
 1. Install Python
-    - Assuming `PYTHON_PATH`
+    - Assuming `PYTHON_PATH` if python is not added to the system Path
+1. Ensure you can execute PowerShell scripts
+    - A Windows "Execution Policy" must allow PowerShell scripts
 1. Get the project sources
 
 The following steps are done in PowerShell in the repo sources
 
-1. Activate Virtual Environment and setup
+1. Create and Activate Virtual Environment
     ```
     cd spellchecker-plugin
     ${PYTHON_PATH}\python.exe -m venv .venv
@@ -24,7 +26,8 @@ The following steps are done in PowerShell in the repo sources
     ```
 1. Set Environment Variables for Qt
     ```
-    ${env:CMAKE_PREFIX_PATH} = "C:\Qt;C:\Qt\Tools\QtCreator;C:\Qt\6.9.3\msvc2022_64"
+    ${QT_CREATOR_PATH} = "C:\Qt\Tools\QtCreator"
+    ${env:CMAKE_PREFIX_PATH} = "C:\Qt;${QT_CREATOR_PATH};C:\Qt\6.9.3\msvc2022_64"
     ```
 1. Set Environment for MSVC
     ```
@@ -41,3 +44,8 @@ The following steps are done in PowerShell in the repo sources
     ```
     cmake --build --preset conan-release
     ```
+1. Copy the plugin into Qt Creator 
+    ```
+    cp .\build\Release\lib\qtcreator\plugins\SpellChecker.dll '${QT_CREATOR_PATH}\lib\qtcreator\plugins\'
+    ```
+1. Run Qt Creator and test the plugin
